@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div>
+        <label>Operation-1</label>
+        <input type="text">
+    </div>
+    <div>
+        <label>Operation-2</label>
+        <input type="text">
+    </div>
+    <div>
+        <button onclick="fun('+')">+</button>
+        <button onclick="fun('-')">-</button>
+        <button onclick="fun('*')">*</button>
+        <button onclick="fun('/')">/</button>
+        <button onclick="fun('%')">%</button>
+        <button onclick="fun('**')">**</button>
+    </div>
+    <div>
+        <label>Result:</label>
+        <input type="text" readonly>
+    </div>
+    <script>
+        let ipr = document.getElementsByTagName("input")
+        function fun(ch) {
+            let a = number(ipr[0].value)
+            let b = number(ipr[1].value)
+            let r
+            switch (ch) {
+                case '+':
+                    r = a + b
+                    break
+                case '-':
+                    r = a - b
+                    break
+                case '*':
+                    r = a * b
+                    break
+                case '/':
+                    r = a / b
+                    break
+                case '%':
+                    r = a % b
+                    break
+                case '**':
+                    r = a ** b
+                    break
+            }
+            ipr[2].value=a+ch+b+"="+r
+        }
+    </script>
+</body>
+</html>

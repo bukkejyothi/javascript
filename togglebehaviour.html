@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img{
+            width: 150px;
+            height: 150px;
+        }
+    </style>
+</head>
+<body>
+    <img src="./img/1.jpeg" alt="">
+    <button onclick="tgl(this)">Hide</button>
+    <script>
+        let imgr=document.getElementsByTagName("img")[0]
+        function tgl(btn){
+            if(btn.innerHTML==="Hide")
+        {
+            btn.innerHTML="show"
+            imgr.style.display="none"
+        }
+        else{
+            btn.innerHTML="Hide"
+            imgr.style.display="block"
+        }
+        }
+    </script>
+</body>
+</html>

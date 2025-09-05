@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .c1{
+            background-color: blue;
+            color: black;
+            font-size: 15px;
+        }
+        .c2{
+            background-color: blueviolet;
+            color: aqua;
+            font-size: 20px;
+        }
+        .c3{
+            background-color: brown;
+            color: beige;
+            font-size: 25px;
+        }
+        div{
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <nav>
+            <button class="c1" onclick="fun(this)">Theme-1</button>
+    <button class="c2" onclick="fun(this)">Theme-2</button>
+    <button class="c3" onclick="fun(this)">Theme-3</button>
+        </nav>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Itaque minus aspernatur impedit perferendis. Officiis doloremque earum laboriosam recusandae perspiciatis in esse voluptate sequi, adipisci ipsam beatae qui dolore numquam deserunt consectetur ad eligendi a dolorem nihil. Nam labore minus fuga possimus molestiae iusto provident est unde architecto dolorem aliquam explicabo ea enim, expedita, laboriosam cumque quibusdam officia consequatur repellat    
+    </div>
+    <script>
+        let dr=document.getElementsByTagName("div")[0]
+        function fun(cls){
+            dr.className=cls
+        }
+    </script>
+</body>
+</html>
